@@ -1,0 +1,22 @@
+﻿@model cobaterus.Models.Coba
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<fieldset>
+    <legend>Coba</legend>
+
+    <div class="display-label">
+         @Html.DisplayNameFor(model => model.add)
+    </div>
+    <div class="display-field">
+        @Html.DisplayFor(model => model.add)
+    </div>
+</fieldset>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id=Model.id }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
